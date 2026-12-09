@@ -1,7 +1,8 @@
 import { jsx as _jsx } from "react/jsx-runtime";
 import { Box, Text } from '@sanity/ui';
 import { useState } from 'react';
-import { useDocumentOperation, useSchema } from 'sanity';
+import { useSchema } from 'sanity';
+import { useDocumentOperation } from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy';
 import { desiredFor, findAudio, jobName, siblingFileRefs, TRANSCRIPT_TYPE } from './core.js';
 import { useHandler } from './handler.js';
 import { Mark } from './components/Brand.js';
